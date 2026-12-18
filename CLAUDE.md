@@ -11,7 +11,7 @@ package.
 One solution `src/Ransomware.sln`:
 
 - `src/Ransomware/Ransomware.csproj`, `OutputType` `WinExe`, `UseWindowsForms`, `TargetFramework`
-  `net9.0-windows`, `RuntimeIdentifiers` `win-x64`. `Main.cs` / `Main.Designer.cs` is the form,
+  `net11.0-windows`, `RuntimeIdentifiers` `win-x64`. `Main.cs` / `Main.Designer.cs` is the form,
   `Program.cs` the entry point, `Config/` reads `Config.xml`. It encrypts with `SharpAESCrypt.dll`.
 - `Config.xml`, `License.txt` and `Readme.txt` are copied to the output directory.
 - `Setup/Ransomware-Setup.iss` plus `Setup/build-setup-files.bat`: the installer.
